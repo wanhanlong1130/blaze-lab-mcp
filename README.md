@@ -1,10 +1,27 @@
 # Blaze Lab MCP
 
-An MCP client can use this bridge to load a refrigeration cycle, change a component and check the resulting flowsheet. The bridge runs locally over standard input and output (stdio). The Blaze Lab service runs the numerical calculations over HTTPS. The REST base URL belongs to the bridge and cannot serve as a remote MCP endpoint.
+Build a refrigeration cycle, change one component and check the result. The bridge connects a local [Model Context Protocol](https://modelcontextprotocol.io/) (MCP) client to the Blaze Lab solver over HTTPS.
 
-## Install and inspect the tools
+[API access](#api-access) · [Quick start](#quick-start) · [Worked examples](#worked-examples) · [All 11 tools](docs/tools.md) · [Citation](#citation)
 
-From the repository root, use Python 3.10 or later.
+![D02 single-stage R410A cycle with calculated temperatures and pressures at the compressor, condenser, expansion valve and evaporator outlets.](docs/figures/d02-cycle.svg)
+
+**D02 · Reference cycle.** Follow the arrows from the compressor to the condenser, expansion valve and evaporator. Each temperature and pressure pair describes the refrigerant leaving a component. The calculation gives 8.18 kW of cooling for 1.91 kW of electrical input.
+
+## API access
+
+| Service information | Details |
+| --- | --- |
+| **Temporary HTTPS base URL** | `https://1.14.60.157/api/v1/` |
+| **Address status** | This IP address is temporary. The official service URL will replace it here when available. |
+| **API key** | **Contact the corresponding author** of *Generating and revising refrigeration models with AI agents* to request a key. Repository access alone does not grant access to the solver. |
+| **Authentication** | Supply `BLAZE_API_KEY` through your client's secret manager or the server process environment. Direct HTTPS requests use Bearer authentication. |
+
+Configure your MCP client to launch the local bridge over **stdio**. The IP address above is the REST API used by the bridge. Keep keys out of prompts, configuration files, GitHub issues and reports. Live calls send the supplied equipment data to the hosted solver.
+
+## Quick start
+
+From the repository root, install with Python 3.10 or later. Listing the tools and running the tests work offline after installation and require no key.
 
 ```sh
 python3 -m venv .venv
@@ -14,11 +31,10 @@ blaze-lab-mcp --list-tools
 python -m unittest discover -s tests -v
 ```
 
-Tool discovery and the offline tests work without a service account. The reference environment used Python 3.12, MCP 1.30.0, HTTPX 0.28.1 and Pydantic 2.14.4.
+<details>
+<summary><strong>Configure a desktop MCP client</strong></summary>
 
-## Connect an MCP client
-
-Use the installed executable as a stdio server. Replace the example path with the output of `command -v blaze-lab-mcp` in the active environment.
+Replace the example path with the output of `command -v blaze-lab-mcp` in the active environment. Configure the client to pass `BLAZE_API_KEY` to this process.
 
 ```json
 {
@@ -31,71 +47,82 @@ Use the installed executable as a stdio server. Replace the example path with th
 }
 ```
 
-Have the client supply `BLAZE_API_KEY` to the server process through its secret manager or process environment. Repository access and service access are separate. The service operator issues keys. Keep them out of prompts, code and reports. Each live tool call sends its inputs to the hosted service. Use only equipment data that you are authorized to send.
+Call `health` with `{}` and record `application_version` and `version` (the API version). Then call `solve_refrigeration` with `{"inputs":{}}` to run D02 with both heat exchangers in geometry mode.
 
-Call `health` first and record `application_version` and `version` (the API version). For a quick check, call `solve_refrigeration` with `{"inputs":{}}`. To change only the condenser tube length, submit the following arguments in a separate call.
+</details>
+
+## Worked examples
+
+Each change starts from a fresh copy of D02. The diagrams and table use local calculations with Blaze Lab 0.9.2 and API 1.5.0. Section 4 of the paper reports the earlier runs with Blaze Lab 0.9.0 and API 1.3.0.
+
+### D04 · Lengthen the condenser tubes
+
+Increase each tube length from 1.1430 to 1.2573 m. Keep the four original refrigerant circuits. Send these arguments to `solve_refrigeration`.
 
 ```json
-{"inputs":{"condenser_coil":{"geometry":{"tube_length_m":1.2573}}}}
+{
+  "inputs": {
+    "condenser_coil": {
+      "geometry": {"tube_length_m": 1.2573}
+    }
+  }
+}
 ```
 
-Check convergence and the energy residual before comparing capacity, power, cooling COP and condenser pressure drop. A COP comparison alone cannot confirm the tube order.
+![D04 finned-tube condenser showing the additional 114.3 mm and the changes in cooling capacity, COP and refrigerant pressure drop.](docs/figures/d04-condenser.svg)
 
-## Five cases from Section 4
+The longer tubes raise the coefficient of performance (COP) from 4.284 to 4.427. The refrigerant pressure drop also rises, from 1.490 to 1.649 kPa.
 
-[The example client](examples/section4.py) loads the refrigeration template and both dry-coil designs. It copies D02 independently for each change and saves the exact input graphs, server versions and full responses. Run it from this checkout with the service key supplied through the process environment.
+### D06 · Reroute the same 30 tubes
+
+Return to the original tube length. Split the refrigerant equally among three paths and check each ordered tube list from inlet to outlet.
+
+![D06 condenser circuit A runs from tube 10 to 1, B from 11 to 20 and C from 30 to 21. Each carries one third of the refrigerant.](docs/figures/d06-circuits.svg)
+
+<details>
+<summary><strong>Show the complete D06 arguments for solve_refrigeration</strong></summary>
+
+```json
+{
+  "inputs": {
+    "condenser_coil": {
+      "geometry": {
+        "circuits": [
+          [10, 9, 8, 7, 6, 5, 4, 3, 2, 1],
+          [11, 12, 13, 14, 15, 16, 17, 18, 19, 20],
+          [30, 29, 28, 27, 26, 25, 24, 23, 22, 21]
+        ],
+        "flow_fractions": [0.3333333333333333, 0.3333333333333333, 0.3333333333333333]
+      }
+    }
+  }
+}
+```
+
+</details>
+
+Reversing circuit B preserves both the tube count and the flow split. Check that the first tube is **11** and the last is **20**. A COP comparison alone cannot establish the flow direction.
+
+### Run all five cases
+
+With a key in the environment, run the [Section 4 client](examples/section4.py) from the repository root. It retrieves the template and coil designs, validates each flowsheet and saves the server versions, input graphs and full results.
 
 ```sh
 python examples/section4.py > report.json
 ```
 
-| Case | Change from D02 |
-| --- | --- |
-| D02 | Geometry calculations for both coils, with 0.45212 m evaporator tubes and 1.143 m condenser tubes |
-| D03 | Increase the evaporator tube length by 10% |
-| D04 | Increase the condenser tube length by 10% |
-| D05 | Increase condenser air mass flow by 20% while retaining fan power and the heat transfer coefficient |
-| D06 | Route three equal-flow circuits through tubes 10 to 1, 11 to 20 and 30 to 21, respectively |
+| Case | Change from D02 | Cooling (kW) | Input (kW) | COP | Condenser pressure drop (kPa) |
+| --- | --- | ---: | ---: | ---: | ---: |
+| D02 | Reference cycle | 8.180 | 1.910 | 4.284 | 1.490 |
+| D03 | Evaporator tubes 10% longer | 8.320 | 1.919 | 4.335 | 1.533 |
+| D04 | Condenser tubes 10% longer | 8.257 | 1.865 | 4.427 | 1.649 |
+| D05 | Condenser air mass flow up 20% | 8.231 | 1.881 | 4.377 | 1.498 |
+| D06 | Three equal-flow condenser circuits | 8.298 | 1.842 | 4.505 | 3.342 |
 
-The study used Blaze Lab 0.9.0 with API 1.3.0. This bridge targets Blaze Lab 0.9.2 with API 1.5.0. Compare the saved inputs, versions and unrounded metrics before interpreting differences from Table 2. The script runs new calculations using the available service. The recorded results and the separate offline solver and local MCP server for Section 5 belong to the manuscript’s accompanying files.
+At a condenser pressure-drop limit of 2 kPa, D04 qualifies and D06 exceeds the limit. Check convergence, the energy residual and unrounded metrics before selecting a design. D05 holds fan power and the air-side heat transfer coefficient fixed.
 
-## MCP tools and HTTPS requests
-
-The bridge sends authenticated requests to `https://1.14.60.157/api/v1/`. The routes below are relative to that base. A compound tool can make several requests. Allow time for a solve and respect the server’s `Retry-After` response on HTTP 429.
-
-| Tool | Example arguments | Main HTTPS requests |
-| --- | --- | --- |
-| `health` | `{}` | GET `health` |
-| `catalog` | `{"section":"templates"}` | GET `models`, `equipment/catalog` or `flowsheets/templates` |
-| `model_info` | `{"model":"refrigeration"}` | GET `models/{model}` and `models/{model}/defaults` |
-| `equipment_info` | `{"kind":"ref_condenser"}` | GET `equipment/{kind}/defaults` and `equipment/catalog` |
-| `edit_equipment` | `{"edit":{"type":"ref_condenser","coil":{"geometry":{"tube_length_m":1.2573}}}}` | POST `equipment/edit` returns a validated copy |
-| `solve_model` | `{"model":"refrigeration","inputs":{}}` | POST `models/{model}/solve` with native model defaults |
-| `solve_refrigeration` | `{"inputs":{}}` | POST `models/refrigeration/solve` with both coils in geometry mode by default |
-| `flowsheet` | `{"action":"solve","template":"refrigeration"}` | GET `flowsheets/templates`, POST `flowsheets/validate` and, if valid, POST `flowsheets/solve` |
-| `coil` | `action` is `import`, `export` or `rate` | POST `equipment/coil/import/{kind}`, `equipment/coil/export` or `equipment/coil/rate-single-phase` |
-| `seasonal` | `{"action":"catalog"}` | GET `seasonal/catalog` or `seasonal/schema`, POST `seasonal/calculate` |
-| `lccp` | `{"action":"defaults"}` | GET `lccp/defaults` or POST `lccp/{action}` |
-
-For direct HTTPS use, supply the same key as a Bearer token. This Python example submits the geometry reference case without using MCP.
-
-```python
-import os
-import httpx
-from blaze_mcp import CLOUD
-
-auth = {"Authorization": "Bearer " + os.environ["BLAZE_API_KEY"]}
-with httpx.Client(base_url=CLOUD, headers=auth, timeout=75, trust_env=False) as client:
-    response = client.get("health")
-    response.raise_for_status()
-    print(response.json())
-    inputs = {"evaporator_hx": "geometry", "condenser_hx": "geometry"}
-    response = client.post("models/refrigeration/solve", json={"inputs": inputs})
-    response.raise_for_status()
-    result = response.json()
-    print(result["diagnostics"], result["metrics"])
-```
+The recorded study results and the separate local MCP server for the offline example in Section 5 are part of the paper's accompanying files. For other calculations, see the [tool reference and direct HTTPS example](docs/tools.md).
 
 ## Citation
 
-Blaze Lab, 2026. Blaze Lab MCP: A bridge to the refrigeration simulation service. Version 0.1.0. GitHub. https://github.com/wanhanlong1130/blaze-lab-mcp
+Blaze Lab, 2026. *Blaze Lab MCP: A bridge to the refrigeration simulation service*. Version 0.1.1. [GitHub](https://github.com/wanhanlong1130/blaze-lab-mcp). [Citation metadata](CITATION.cff)

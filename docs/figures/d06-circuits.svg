@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="450" viewBox="0 0 1120 450" role="img" aria-labelledby="title desc">
+<title id="title">D06 · Three parallel condenser circuits</title><desc id="desc">The inlet flow splits equally. Circuit A runs from tube 10 down to 1, B from 11 to 20, and C from 30 down to 21. Numbers indicate tube IDs in flow order, not physical locations.</desc>
+<defs>
+<linearGradient id="paper" x2="0" y2="1"><stop stop-color="#ffffff"/><stop offset="1" stop-color="#f3f8fb"/></linearGradient>
+<linearGradient id="copper" x2="0" y2="1"><stop stop-color="#8b411f"/><stop offset=".25" stop-color="#d88857"/><stop offset=".44" stop-color="#ffd4ab"/><stop offset=".75" stop-color="#bd6534"/><stop offset="1" stop-color="#854026"/></linearGradient>
+<linearGradient id="metal" x2="1" y2=".12"><stop stop-color="#b9cfda"/><stop offset=".45" stop-color="#f7fcff"/><stop offset="1" stop-color="#94acbd"/></linearGradient>
+</defs>
+<rect x="0" y="0" width="1120" height="450" rx="0" fill="url(#paper)" stroke="none" stroke-width="1"/>
+<rect x="0" y="0" width="1120" height="6" rx="0" fill="#007970" stroke="none" stroke-width="1"/>
+<text x="36" y="53" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="26" text-anchor="start" fill="#007970" >D06</text>
+<path d="M110 30V57" fill="none" stroke="#cbdbe2" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<text x="134" y="53" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="28" text-anchor="start" fill="#162f46" >Three parallel condenser circuits</text>
+<text x="1084" y="52" font-family="Arial, Helvetica, sans-serif" font-weight="400" font-size="20" text-anchor="end" fill="#425f73" >30 tubes  /  equal flow</text>
+<path d="M36 78H1084" fill="none" stroke="#cbdbe2" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" />
+<text x="35" y="122" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="21" text-anchor="start" fill="#425f73" >Inlet</text>
+<text x="1085" y="122" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="21" text-anchor="end" fill="#425f73" >Outlet</text>
+<text x="560" y="122" font-family="Arial, Helvetica, sans-serif" font-weight="400" font-size="21" text-anchor="middle" fill="#425f73" >Tube number in flow order</text>
+<path d="M34 245H80 M80 164V326 M1040 164V326 M1040 245H1086" fill="none" stroke="#162f46" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<path fill="#162f46" transform="translate(52 245) rotate(0) scale(0.92)" d="M-10 -8 L9 0 L-10 8 L-6 0Z"/>
+<path fill="#162f46" transform="translate(1077 245) rotate(0) scale(0.92)" d="M-10 -8 L9 0 L-10 8 L-6 0Z"/>
+<path d="M80 164H1040" fill="none" stroke="#007970" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="80" cy="164" r="5" fill="#007970" stroke="none" stroke-width="1"/>
+<circle cx="1040" cy="164" r="5" fill="#007970" stroke="none" stroke-width="1"/>
+<rect x="103" y="141" width="92" height="46" rx="8" fill="#007970" stroke="none" stroke-width="1"/>
+<text x="149" y="172" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="21" text-anchor="middle" fill="white" >A  1/3</text>
+<circle cx="247" cy="164" r="23" fill="#fff" stroke="#007970" stroke-width="2.8"/>
+<text x="247" y="172" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="22" text-anchor="middle" fill="#162f46" >10</text>
+<path fill="#007970" transform="translate(288 164) rotate(0) scale(0.84)" d="M-10 -8 L9 0 L-10 8 L-6 0Z"/>
+<circle cx="329" cy="164" r="23" fill="#fff" stroke="#007970" stroke-width="2.8"/>
+<text x="329" y="172" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="22" text-anchor="middle" fill="#162f46" >9</text>
+<path fill="#007970" transform="translate(370 164) rotate(0) scale(0.84)" d="M-10 -8 L9 0 L-10 8 L-6 0Z"/>
+<circle cx="411" cy="164" r="23" fill="#fff" stroke="#007970" stroke-width="2.8"/>
+<text x="411" y="172" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="22" text-anchor="middle" fill="#162f46" >8</text>
+<path fill="#007970" transform="translate(452 164) rotate(0) scale(0.84)" d="M-10 -8 L9 0 L-10 8 L-6 0Z"/>
+<circle cx="493" cy="164" r="23" fill="#fff" stroke="#007970" stroke-width="2.8"/>
+<text x="493" y="172" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="22" text-anchor="middle" fill="#162f46" >7</text>
+<path fill="#007970" transform="translate(534 164) rotate(0) scale(0.84)" d="M-10 -8 L9 0 L-10 8 L-6 0Z"/>
+<circle cx="575" cy="164" r="23" fill="#fff" stroke="#007970" stroke-width="2.8"/>
+<text x="575" y="172" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="22" text-anchor="middle" fill="#162f46" >6</text>
+<path fill="#007970" transform="translate(616 164) rotate(0) scale(0.84)" d="M-10 -8 L9 0 L-10 8 L-6 0Z"/>
+<circle cx="657" cy="164" r="23" fill="#fff" stroke="#007970" stroke-width="2.8"/>
+<text x="657" y="172" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="22" text-anchor="middle" fill="#162f46" >5</text>
+<path fill="#007970" transform="translate(698 164) rotate(0) scale(0.84)" d="M-10 -8 L9 0 L-10 8 L-6 0Z"/>
+<circle cx="739" cy="164" r="23" fill="#fff" stroke="#007970" stroke-width="2.8"/>
+<text x="739" y="172" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="22" text-anchor="middle" fill="#162f46" >4</text>
+<path fill="#007970" transform="translate(780 164) rotate(0) scale(0.84)" d="M-10 -8 L9 0 L-10 8 L-6 0Z"/>
+<circle cx="821" cy="164" r="23" fill="#fff" stroke="#007970" stroke-width="2.8"/>
+<text x="821" y="172" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="22" text-anchor="middle" fill="#162f46" >3</text>
+<path fill="#007970" transform="translate(862 164) rotate(0) scale(0.84)" d="M-10 -8 L9 0 L-10 8 L-6 0Z"/>
+<circle cx="903" cy="164" r="23" fill="#fff" stroke="#007970" stroke-width="2.8"/>
+<text x="903" y="172" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="22" text-anchor="middle" fill="#162f46" >2</text>
+<path fill="#007970" transform="translate(944 164) rotate(0) scale(0.84)" d="M-10 -8 L9 0 L-10 8 L-6 0Z"/>
+<circle cx="985" cy="164" r="23" fill="#fff" stroke="#007970" stroke-width="2.8"/>
+<text x="985" y="172" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="22" text-anchor="middle" fill="#162f46" >1</text>
+<path fill="#007970" transform="translate(1022 164) rotate(0) scale(0.84)" d="M-10 -8 L9 0 L-10 8 L-6 0Z"/>
+<path d="M80 245H1040" fill="none" stroke="#166aa7" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="80" cy="245" r="5" fill="#166aa7" stroke="none" stroke-width="1"/>
+<circle cx="1040" cy="245" r="5" fill="#166aa7" stroke="none" stroke-width="1"/>
+<rect x="103" y="222" width="92" height="46" rx="8" fill="#166aa7" stroke="none" stroke-width="1"/>
+<text x="149" y="253" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="21" text-anchor="middle" fill="white" >B  1/3</text>
+<circle cx="247" cy="245" r="23" fill="#fff" stroke="#166aa7" stroke-width="2.8"/>
+<text x="247" y="253" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="22" text-anchor="middle" fill="#162f46" >11</text>
+<path fill="#166aa7" transform="translate(288 245) rotate(0) scale(0.84)" d="M-10 -8 L9 0 L-10 8 L-6 0Z"/>
+<circle cx="329" cy="245" r="23" fill="#fff" stroke="#166aa7" stroke-width="2.8"/>
+<text x="329" y="253" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="22" text-anchor="middle" fill="#162f46" >12</text>
+<path fill="#166aa7" transform="translate(370 245) rotate(0) scale(0.84)" d="M-10 -8 L9 0 L-10 8 L-6 0Z"/>
+<circle cx="411" cy="245" r="23" fill="#fff" stroke="#166aa7" stroke-width="2.8"/>
+<text x="411" y="253" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="22" text-anchor="middle" fill="#162f46" >13</text>
+<path fill="#166aa7" transform="translate(452 245) rotate(0) scale(0.84)" d="M-10 -8 L9 0 L-10 8 L-6 0Z"/>
+<circle cx="493" cy="245" r="23" fill="#fff" stroke="#166aa7" stroke-width="2.8"/>
+<text x="493" y="253" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="22" text-anchor="middle" fill="#162f46" >14</text>
+<path fill="#166aa7" transform="translate(534 245) rotate(0) scale(0.84)" d="M-10 -8 L9 0 L-10 8 L-6 0Z"/>
+<circle cx="575" cy="245" r="23" fill="#fff" stroke="#166aa7" stroke-width="2.8"/>
+<text x="575" y="253" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="22" text-anchor="middle" fill="#162f46" >15</text>
+<path fill="#166aa7" transform="translate(616 245) rotate(0) scale(0.84)" d="M-10 -8 L9 0 L-10 8 L-6 0Z"/>
+<circle cx="657" cy="245" r="23" fill="#fff" stroke="#166aa7" stroke-width="2.8"/>
+<text x="657" y="253" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="22" text-anchor="middle" fill="#162f46" >16</text>
+<path fill="#166aa7" transform="translate(698 245) rotate(0) scale(0.84)" d="M-10 -8 L9 0 L-10 8 L-6 0Z"/>
+<circle cx="739" cy="245" r="23" fill="#fff" stroke="#166aa7" stroke-width="2.8"/>
+<text x="739" y="253" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="22" text-anchor="middle" fill="#162f46" >17</text>
+<path fill="#166aa7" transform="translate(780 245) rotate(0) scale(0.84)" d="M-10 -8 L9 0 L-10 8 L-6 0Z"/>
+<circle cx="821" cy="245" r="23" fill="#fff" stroke="#166aa7" stroke-width="2.8"/>
+<text x="821" y="253" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="22" text-anchor="middle" fill="#162f46" >18</text>
+<path fill="#166aa7" transform="translate(862 245) rotate(0) scale(0.84)" d="M-10 -8 L9 0 L-10 8 L-6 0Z"/>
+<circle cx="903" cy="245" r="23" fill="#fff" stroke="#166aa7" stroke-width="2.8"/>
+<text x="903" y="253" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="22" text-anchor="middle" fill="#162f46" >19</text>
+<path fill="#166aa7" transform="translate(944 245) rotate(0) scale(0.84)" d="M-10 -8 L9 0 L-10 8 L-6 0Z"/>
+<circle cx="985" cy="245" r="23" fill="#fff" stroke="#166aa7" stroke-width="2.8"/>
+<text x="985" y="253" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="22" text-anchor="middle" fill="#162f46" >20</text>
+<path fill="#166aa7" transform="translate(1022 245) rotate(0) scale(0.84)" d="M-10 -8 L9 0 L-10 8 L-6 0Z"/>
+<path d="M80 326H1040" fill="none" stroke="#c44d21" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="80" cy="326" r="5" fill="#c44d21" stroke="none" stroke-width="1"/>
+<circle cx="1040" cy="326" r="5" fill="#c44d21" stroke="none" stroke-width="1"/>
+<rect x="103" y="303" width="92" height="46" rx="8" fill="#c44d21" stroke="none" stroke-width="1"/>
+<text x="149" y="334" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="21" text-anchor="middle" fill="white" >C  1/3</text>
+<circle cx="247" cy="326" r="23" fill="#fff" stroke="#c44d21" stroke-width="2.8"/>
+<text x="247" y="334" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="22" text-anchor="middle" fill="#162f46" >30</text>
+<path fill="#c44d21" transform="translate(288 326) rotate(0) scale(0.84)" d="M-10 -8 L9 0 L-10 8 L-6 0Z"/>
+<circle cx="329" cy="326" r="23" fill="#fff" stroke="#c44d21" stroke-width="2.8"/>
+<text x="329" y="334" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="22" text-anchor="middle" fill="#162f46" >29</text>
+<path fill="#c44d21" transform="translate(370 326) rotate(0) scale(0.84)" d="M-10 -8 L9 0 L-10 8 L-6 0Z"/>
+<circle cx="411" cy="326" r="23" fill="#fff" stroke="#c44d21" stroke-width="2.8"/>
+<text x="411" y="334" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="22" text-anchor="middle" fill="#162f46" >28</text>
+<path fill="#c44d21" transform="translate(452 326) rotate(0) scale(0.84)" d="M-10 -8 L9 0 L-10 8 L-6 0Z"/>
+<circle cx="493" cy="326" r="23" fill="#fff" stroke="#c44d21" stroke-width="2.8"/>
+<text x="493" y="334" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="22" text-anchor="middle" fill="#162f46" >27</text>
+<path fill="#c44d21" transform="translate(534 326) rotate(0) scale(0.84)" d="M-10 -8 L9 0 L-10 8 L-6 0Z"/>
+<circle cx="575" cy="326" r="23" fill="#fff" stroke="#c44d21" stroke-width="2.8"/>
+<text x="575" y="334" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="22" text-anchor="middle" fill="#162f46" >26</text>
+<path fill="#c44d21" transform="translate(616 326) rotate(0) scale(0.84)" d="M-10 -8 L9 0 L-10 8 L-6 0Z"/>
+<circle cx="657" cy="326" r="23" fill="#fff" stroke="#c44d21" stroke-width="2.8"/>
+<text x="657" y="334" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="22" text-anchor="middle" fill="#162f46" >25</text>
+<path fill="#c44d21" transform="translate(698 326) rotate(0) scale(0.84)" d="M-10 -8 L9 0 L-10 8 L-6 0Z"/>
+<circle cx="739" cy="326" r="23" fill="#fff" stroke="#c44d21" stroke-width="2.8"/>
+<text x="739" y="334" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="22" text-anchor="middle" fill="#162f46" >24</text>
+<path fill="#c44d21" transform="translate(780 326) rotate(0) scale(0.84)" d="M-10 -8 L9 0 L-10 8 L-6 0Z"/>
+<circle cx="821" cy="326" r="23" fill="#fff" stroke="#c44d21" stroke-width="2.8"/>
+<text x="821" y="334" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="22" text-anchor="middle" fill="#162f46" >23</text>
+<path fill="#c44d21" transform="translate(862 326) rotate(0) scale(0.84)" d="M-10 -8 L9 0 L-10 8 L-6 0Z"/>
+<circle cx="903" cy="326" r="23" fill="#fff" stroke="#c44d21" stroke-width="2.8"/>
+<text x="903" y="334" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="22" text-anchor="middle" fill="#162f46" >22</text>
+<path fill="#c44d21" transform="translate(944 326) rotate(0) scale(0.84)" d="M-10 -8 L9 0 L-10 8 L-6 0Z"/>
+<circle cx="985" cy="326" r="23" fill="#fff" stroke="#c44d21" stroke-width="2.8"/>
+<text x="985" y="334" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="22" text-anchor="middle" fill="#162f46" >21</text>
+<path fill="#c44d21" transform="translate(1022 326) rotate(0) scale(0.84)" d="M-10 -8 L9 0 L-10 8 L-6 0Z"/>
+<path d="M36 381H1084" fill="none" stroke="#cbdbe2" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" />
+<text x="36" y="421" font-family="Arial, Helvetica, sans-serif" font-weight="400" font-size="20" text-anchor="start" fill="#425f73" >Each tube appears once. Positions show sequence, not physical spacing.</text>
+</svg>

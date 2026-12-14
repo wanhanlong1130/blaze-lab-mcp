@@ -11,6 +11,7 @@ from mcp.server.fastmcp import FastMCP
 from mcp.server.fastmcp.exceptions import ToolError
 from pydantic import Field
 
+# Temporary HTTPS endpoint. Update this constant and the README API access table together.
 CLOUD = "https://1.14.60.157/api/v1/"
 Object = dict[str, object]
 

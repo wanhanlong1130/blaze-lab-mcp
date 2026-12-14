@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "blaze-lab-mcp"
-version = "0.1.0"
+version = "0.1.1"
 description = "A stdio MCP bridge to the Blaze Lab refrigeration simulation service"
 readme = "README.md"
 requires-python = ">=3.10"

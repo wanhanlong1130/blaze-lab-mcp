@@ -4,5 +4,5 @@ title: "Blaze Lab MCP: A bridge to the refrigeration simulation service"
 type: software
 authors:
   - name: "Blaze Lab"
-version: "0.1.0"
+version: "0.1.1"
 repository-code: "https://github.com/wanhanlong1130/blaze-lab-mcp"

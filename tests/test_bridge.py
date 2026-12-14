@@ -2,9 +2,11 @@
 import json
 import os
 from pathlib import Path
+import re
 import sys
 import unittest
 from unittest.mock import patch
+from xml.etree import ElementTree
 
 import httpx
 from mcp import ClientSession, StdioServerParameters
@@ -18,6 +20,32 @@ ROOT = Path(__file__).resolve().parents[1]
 
 
 class Tests(unittest.IsolatedAsyncioTestCase):
+    def test_documented_endpoint(self):
+        readme = (ROOT / "README.md").read_text(encoding="utf-8")
+        section = readme.split("## API access\n", 1)[1].split("\n## ", 1)[0]
+        self.assertIn(f"`{CLOUD}`", section)
+        self.assertIn("BLAZE_API_KEY", section)
+        self.assertEqual(readme.count(CLOUD), 1)
+        self.assertTrue(CLOUD.startswith("https://") and CLOUD.endswith("/"))
+
+    def test_illustrated_examples(self):
+        readme = (ROOT / "README.md").read_text(encoding="utf-8")
+        illustrations = re.findall(r"!\[[^\]]*\]\((docs/figures/[^)]+\.svg)\)", readme)
+        self.assertEqual(len(illustrations), 3)
+        for name in illustrations:
+            root = ElementTree.parse(ROOT / name).getroot()
+            self.assertTrue(root.findtext("{http://www.w3.org/2000/svg}desc"))
+        examples = [json.loads(code) for code in re.findall(
+            r"```json\n(.*?)\n```", readme, re.DOTALL
+        )]
+        length, routing = [ex["inputs"]["condenser_coil"]["geometry"]
+                           for ex in examples if "inputs" in ex]
+        self.assertAlmostEqual(length["tube_length_m"], 1.143 * 1.10)
+        self.assertEqual(routing["circuits"], [
+            list(range(10, 0, -1)), list(range(11, 21)), list(range(30, 20, -1))
+        ])
+        self.assertEqual(routing["flow_fractions"], [1 / 3] * 3)
+
     async def test_stdio_without_credentials(self):
         params = StdioServerParameters(command=sys.executable, args=[str(ROOT / "blaze_mcp.py")],
                                        env={"BLAZE_API_KEY": ""})

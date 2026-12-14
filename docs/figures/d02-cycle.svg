@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="520" viewBox="0 0 1120 520" role="img" aria-labelledby="title desc">
+<title id="title">D02 · Single-stage refrigeration cycle</title><desc id="desc">R410A flows from the compressor through the condenser, expansion valve and evaporator, then back to the compressor. Pressures and temperatures are calculated at the component outlets.</desc>
+<defs>
+<linearGradient id="paper" x2="0" y2="1"><stop stop-color="#ffffff"/><stop offset="1" stop-color="#f3f8fb"/></linearGradient>
+<linearGradient id="copper" x2="0" y2="1"><stop stop-color="#8b411f"/><stop offset=".25" stop-color="#d88857"/><stop offset=".44" stop-color="#ffd4ab"/><stop offset=".75" stop-color="#bd6534"/><stop offset="1" stop-color="#854026"/></linearGradient>
+<linearGradient id="metal" x2="1" y2=".12"><stop stop-color="#b9cfda"/><stop offset=".45" stop-color="#f7fcff"/><stop offset="1" stop-color="#94acbd"/></linearGradient>
+</defs>
+<rect x="0" y="0" width="1120" height="520" rx="0" fill="url(#paper)" stroke="none" stroke-width="1"/>
+<rect x="0" y="0" width="1120" height="6" rx="0" fill="#007970" stroke="none" stroke-width="1"/>
+<text x="36" y="53" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="26" text-anchor="start" fill="#007970" >D02</text>
+<path d="M110 30V57" fill="none" stroke="#cbdbe2" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<text x="134" y="53" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="28" text-anchor="start" fill="#162f46" >Single-stage refrigeration cycle</text>
+<text x="1084" y="52" font-family="Arial, Helvetica, sans-serif" font-weight="400" font-size="20" text-anchor="end" fill="#425f73" >R410A  /  1,000 rpm</text>
+<path d="M36 78H1084" fill="none" stroke="#cbdbe2" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M941 260V200q0 -16 -16 -16H195q-16 0 -16 16V264" fill="none" stroke="#c44d21" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M179 316V380q0 16 16 16H925q16 0 16 -16V320" fill="none" stroke="#166aa7" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+<path fill="#c44d21" transform="translate(294 184) rotate(180) scale(1.25)" d="M-10 -8 L9 0 L-10 8 L-6 0Z"/>
+<path fill="#166aa7" transform="translate(294 396) rotate(0) scale(1.25)" d="M-10 -8 L9 0 L-10 8 L-6 0Z"/>
+<path fill="#c44d21" transform="translate(826 184) rotate(180) scale(1.25)" d="M-10 -8 L9 0 L-10 8 L-6 0Z"/>
+<path fill="#166aa7" transform="translate(826 396) rotate(0) scale(1.25)" d="M-10 -8 L9 0 L-10 8 L-6 0Z"/>
+<rect x="401" y="151" width="318" height="66" rx="5" fill="#edf5f8" stroke="#162f46" stroke-width="2"/>
+<path d="M409 154v60" fill="none" stroke="#a6bcc8" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M417 154v60" fill="none" stroke="#a6bcc8" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M425 154v60" fill="none" stroke="#a6bcc8" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M433 154v60" fill="none" stroke="#a6bcc8" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M441 154v60" fill="none" stroke="#a6bcc8" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M449 154v60" fill="none" stroke="#a6bcc8" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M457 154v60" fill="none" stroke="#a6bcc8" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M465 154v60" fill="none" stroke="#a6bcc8" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M473 154v60" fill="none" stroke="#a6bcc8" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M481 154v60" fill="none" stroke="#a6bcc8" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M489 154v60" fill="none" stroke="#a6bcc8" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M497 154v60" fill="none" stroke="#a6bcc8" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M505 154v60" fill="none" stroke="#a6bcc8" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M513 154v60" fill="none" stroke="#a6bcc8" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M521 154v60" fill="none" stroke="#a6bcc8" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M529 154v60" fill="none" stroke="#a6bcc8" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M537 154v60" fill="none" stroke="#a6bcc8" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M545 154v60" fill="none" stroke="#a6bcc8" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M553 154v60" fill="none" stroke="#a6bcc8" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M561 154v60" fill="none" stroke="#a6bcc8" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M569 154v60" fill="none" stroke="#a6bcc8" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M577 154v60" fill="none" stroke="#a6bcc8" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M585 154v60" fill="none" stroke="#a6bcc8" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M593 154v60" fill="none" stroke="#a6bcc8" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M601 154v60" fill="none" stroke="#a6bcc8" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M609 154v60" fill="none" stroke="#a6bcc8" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M617 154v60" fill="none" stroke="#a6bcc8" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M625 154v60" fill="none" stroke="#a6bcc8" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M633 154v60" fill="none" stroke="#a6bcc8" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M641 154v60" fill="none" stroke="#a6bcc8" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M649 154v60" fill="none" stroke="#a6bcc8" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M657 154v60" fill="none" stroke="#a6bcc8" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M665 154v60" fill="none" stroke="#a6bcc8" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M673 154v60" fill="none" stroke="#a6bcc8" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M681 154v60" fill="none" stroke="#a6bcc8" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M689 154v60" fill="none" stroke="#a6bcc8" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M697 154v60" fill="none" stroke="#a6bcc8" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M705 154v60" fill="none" stroke="#a6bcc8" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M713 154v60" fill="none" stroke="#a6bcc8" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M401 184h15l12 -19 24 38 12 -19l12 -19 24 38 12 -19l12 -19 24 38 12 -19l12 -19 24 38 12 -19l12 -19 24 38 12 -19l12 -19 24 38 12 -19h15" fill="none" stroke="white" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M401 184h15l12 -19 24 38 12 -19l12 -19 24 38 12 -19l12 -19 24 38 12 -19l12 -19 24 38 12 -19l12 -19 24 38 12 -19l12 -19 24 38 12 -19h15" fill="none" stroke="#c44d21" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="401" y="363" width="318" height="66" rx="5" fill="#edf5f8" stroke="#162f46" stroke-width="2"/>
+<path d="M409 366v60" fill="none" stroke="#a6bcc8" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M417 366v60" fill="none" stroke="#a6bcc8" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M425 366v60" fill="none" stroke="#a6bcc8" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M433 366v60" fill="none" stroke="#a6bcc8" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M441 366v60" fill="none" stroke="#a6bcc8" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M449 366v60" fill="none" stroke="#a6bcc8" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M457 366v60" fill="none" stroke="#a6bcc8" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M465 366v60" fill="none" stroke="#a6bcc8" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M473 366v60" fill="none" stroke="#a6bcc8" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M481 366v60" fill="none" stroke="#a6bcc8" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M489 366v60" fill="none" stroke="#a6bcc8" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M497 366v60" fill="none" stroke="#a6bcc8" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M505 366v60" fill="none" stroke="#a6bcc8" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M513 366v60" fill="none" stroke="#a6bcc8" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M521 366v60" fill="none" stroke="#a6bcc8" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M529 366v60" fill="none" stroke="#a6bcc8" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M537 366v60" fill="none" stroke="#a6bcc8" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M545 366v60" fill="none" stroke="#a6bcc8" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M553 366v60" fill="none" stroke="#a6bcc8" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M561 366v60" fill="none" stroke="#a6bcc8" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M569 366v60" fill="none" stroke="#a6bcc8" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M577 366v60" fill="none" stroke="#a6bcc8" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M585 366v60" fill="none" stroke="#a6bcc8" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M593 366v60" fill="none" stroke="#a6bcc8" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M601 366v60" fill="none" stroke="#a6bcc8" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M609 366v60" fill="none" stroke="#a6bcc8" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M617 366v60" fill="none" stroke="#a6bcc8" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M625 366v60" fill="none" stroke="#a6bcc8" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M633 366v60" fill="none" stroke="#a6bcc8" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M641 366v60" fill="none" stroke="#a6bcc8" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M649 366v60" fill="none" stroke="#a6bcc8" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M657 366v60" fill="none" stroke="#a6bcc8" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M665 366v60" fill="none" stroke="#a6bcc8" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M673 366v60" fill="none" stroke="#a6bcc8" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M681 366v60" fill="none" stroke="#a6bcc8" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M689 366v60" fill="none" stroke="#a6bcc8" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M697 366v60" fill="none" stroke="#a6bcc8" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M705 366v60" fill="none" stroke="#a6bcc8" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M713 366v60" fill="none" stroke="#a6bcc8" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M401 396h15l12 -19 24 38 12 -19l12 -19 24 38 12 -19l12 -19 24 38 12 -19l12 -19 24 38 12 -19l12 -19 24 38 12 -19l12 -19 24 38 12 -19h15" fill="none" stroke="white" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M401 396h15l12 -19 24 38 12 -19l12 -19 24 38 12 -19l12 -19 24 38 12 -19l12 -19 24 38 12 -19l12 -19 24 38 12 -19l12 -19 24 38 12 -19h15" fill="none" stroke="#166aa7" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round" />
+<text x="560" y="128" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="24" text-anchor="middle" fill="#162f46" >Condenser</text>
+<text x="560" y="466" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="24" text-anchor="middle" fill="#162f46" >Evaporator</text>
+<path d="M151 263H207L151 317H207Z" fill="#fff" stroke="#162f46" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M179 290h-39" fill="none" stroke="#162f46" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="135" cy="290" r="6" fill="#162f46" stroke="none" stroke-width="1"/>
+<circle cx="941" cy="290" r="46" fill="#fff" stroke="#162f46" stroke-width="3.5"/>
+<path d="M904 316L923 248 M978 316L959 248" fill="none" stroke="#162f46" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M941 310V276" fill="none" stroke="#162f46" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<path fill="#162f46" transform="translate(941 274) rotate(-90) scale(0.94)" d="M-10 -8 L9 0 L-10 8 L-6 0Z"/>
+<text x="232" y="285" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="21" text-anchor="start" fill="#162f46" >Expansion</text>
+<text x="232" y="310" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="21" text-anchor="start" fill="#162f46" >valve</text>
+<text x="872" y="297" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="21" text-anchor="end" fill="#162f46" >Compressor</text>
+<text x="836" y="124" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="24" text-anchor="middle" fill="#162f46" >76.6 °C</text>
+<text x="836" y="150" font-family="Arial, Helvetica, sans-serif" font-weight="400" font-size="19" text-anchor="middle" fill="#425f73" >32.973 bar</text>
+<text x="284" y="124" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="24" text-anchor="middle" fill="#162f46" >48.1 °C</text>
+<text x="284" y="150" font-family="Arial, Helvetica, sans-serif" font-weight="400" font-size="19" text-anchor="middle" fill="#425f73" >32.958 bar</text>
+<text x="284" y="439" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="24" text-anchor="middle" fill="#162f46" >8.6 °C</text>
+<text x="284" y="465" font-family="Arial, Helvetica, sans-serif" font-weight="400" font-size="19" text-anchor="middle" fill="#425f73" >10.436 bar</text>
+<text x="836" y="439" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="24" text-anchor="middle" fill="#162f46" >13.6 °C</text>
+<text x="836" y="465" font-family="Arial, Helvetica, sans-serif" font-weight="400" font-size="19" text-anchor="middle" fill="#425f73" >10.417 bar</text>
+<text x="560" y="283" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="29" text-anchor="middle" fill="#007970" >8.18 kW cooling</text>
+<text x="560" y="317" font-family="Arial, Helvetica, sans-serif" font-weight="400" font-size="21" text-anchor="middle" fill="#425f73" >COP 4.284   ·   55.12 g/s</text>
+</svg>
