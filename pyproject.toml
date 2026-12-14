@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "blaze-lab-mcp"
+version = "0.1.0"
+description = "A stdio MCP bridge to the Blaze Lab refrigeration simulation service"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["mcp>=1.20,<2", "httpx>=0.27,<1", "pydantic>=2.8,<3"]
+
+[project.scripts]
+blaze-lab-mcp = "blaze_mcp:main"
+
+[tool.setuptools]
+py-modules = ["blaze_mcp"]
